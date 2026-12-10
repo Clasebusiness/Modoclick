@@ -3043,3 +3043,6 @@ ul {
         font-size: 2rem;
     }
 }
+
+/* Portfolio and dashboard layout */
+.visual-content{display:flex;flex-direction:column;gap:24px;padding:clamp(20px,4vw,44px);min-height:0;isolation:isolate}.visual-main,.visual-dashboard{position:relative;inset:auto;width:100%;min-width:0}.visual-dashboard{background:#080f20;padding:clamp(14px,3vw,24px)}.visual-shell{min-height:0}.visual-main h2{font-size:clamp(2rem,3vw,3.5rem)}.floating-card{pointer-events:none}.project-tabs{flex-wrap:wrap}.project-tab{flex:1 1 130px}.brand-preview{display:grid;place-items:center;padding:clamp(24px,6vw,80px);background:radial-gradient(ellipse at center,#252a32,#08090c);text-align:center}.brand-preview img{width:100%;max-width:540px;max-height:360px;object-fit:contain}.brand-preview strong{font-size:clamp(2rem,5vw,4rem);color:#fff}.brand-clase-business{background:#f7f7f7}.brand-clase-business strong{color:#111}.brand-kings strong,.brand-dari strong{color:#e8c68c}@media(max-width:767px){.brand-preview{min-height:280px}.visual-content{gap:20px}.dashboard-heading{gap:8px;flex-wrap:wrap}}
